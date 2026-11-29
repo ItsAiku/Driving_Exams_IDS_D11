@@ -1,4 +1,4 @@
-# Driving Exams in Estonia — Group D4
+# Driving Exams in Estonia — Group D11
 **Course:** LTAT.02.002 Introduction to Data Science (Autumn 2026), University of Tartu  
 **Authors:** Aivar Allik, Martti Segasaar
 
