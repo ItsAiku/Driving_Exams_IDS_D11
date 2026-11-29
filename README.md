@@ -7,7 +7,7 @@ Using Transpordiamet practical driving exam records (`2021–2026`), we analyze 
 
 ## Files
 - `se_2021.csv` – `se_2026.csv`: Raw yearly exam CSVs (`263,066` rows total)
-- `IDS2026_HW07.ipynb`: Business & Data Understanding + EDA
+- `IDS2026_HW07.ipynb`: Business & Data Understanding + Exploratory Data Analysis
 - `IDS2026_HW10.ipynb`: Combines `se_2021.csv`–`se_2026.csv`, exports `se_train_2021_2024.csv` and `se_test_2025_2026.csv`, runs chronological modeling/evaluation, and generates poster figures
 
 ## Results (2025–2026 Chronological Test, n = 77,737)
